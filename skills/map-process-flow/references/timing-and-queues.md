@@ -1,0 +1,8 @@
+# Timing and queues
+
+Use completed case records to measure total elapsed time from the agreed start to finish. Name the period, clock, sample size, and completion rule. Report open cases and their age separately so they stay visible. Flag missing timestamps and incompatible clocks.
+
+- **Elapsed time.** Use the observed distribution of case totals to report median or P90. Name the percentile method if the result needs to be repeated. Stage medians and stage P90s describe stages. Their sums do not establish end-to-end percentiles. With estimates only, report a labeled scenario and state which paths it assumes.
+- **Work and wait.** Track queue time, active work, and rework separately when the data permits it. Where steps overlap, count the shared interval once in a case's elapsed timeline. If reporting the share of elapsed time spent in work, use matched cases and define how overlapping work or waiting is assigned. Total staff effort can exceed elapsed time. Call a step value-adding only after defining what counts as value for this process.
+- **Constraint.** Compare queue age and growth, arrival and completion rates, capacity, batch behavior, and rework before treating a slow step as a bottleneck. Keep hypotheses distinct from measurements. Rank interventions using the local baseline and the effect on the full flow.
+- **Throughput.** Prefer counted completions per period. Under sufficiently stable flow, average work in progress divided by mean time in the system can estimate throughput. Match the boundary, period, and time unit. Flag accumulating backlogs or changes in case mix before relying on the estimate. [Little's law](https://doi.org/10.1287/opre.9.3.383)
